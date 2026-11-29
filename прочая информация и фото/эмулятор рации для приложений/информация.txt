@@ -3,6 +3,6 @@
 онлайн версия:
 https://dobrishinov.github.io/uvk1-app-bench/web/
 
-репозиторий:
+репозиторий автора:
 https://github.com/dobrishinov/uvk1-app-bench
 _____________________________________________________________________________________

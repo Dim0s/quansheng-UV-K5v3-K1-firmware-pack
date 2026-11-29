@@ -1,9 +1,3 @@
-эмулятор рации, в основном для теста приложений на API от Armel:
-https://dobrishinov.github.io/uvk1-app-bench/web/
-
-репозиторий:
-https://github.com/dobrishinov/uvk1-app-bench
-_____________________________________________________________________________________
 подходящие регуляторы громкости для раций:
 с демпферной смазкой (плавный ход как в ориге), серебристый шток:
 https://www.ozon.ru/product/regulyator-gromkosti-dlya-ratsiy-baofeng-uv-5r-uv-82-bf-888s-1865169352

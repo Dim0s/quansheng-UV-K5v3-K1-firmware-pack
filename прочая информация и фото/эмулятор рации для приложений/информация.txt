@@ -1,0 +1,6 @@
+эмулятор рации, в основном для теста приложений на API от Armel:
+https://dobrishinov.github.io/uvk1-app-bench/web/
+
+репозиторий:
+https://github.com/dobrishinov/uvk1-app-bench
+_____________________________________________________________________________________

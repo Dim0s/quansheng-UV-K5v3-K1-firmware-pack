@@ -1,0 +1,9 @@
+NanoVNA-App - программа для обновления прошивки и полной работой с NanoVNA на компе
+
+репозиторий:
+https://github.com/owenduffy/NanoVNA-App/releases
+_____________________________________________________________________________________
+DfuSe_Demo_V3.0.6 - программа для обновления прошивки
+
+сайт:
+https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-stm32080.html

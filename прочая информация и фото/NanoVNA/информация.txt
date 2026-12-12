@@ -56,14 +56,16 @@ https://www.youtube.com/live/UAtGIhUyNto
 _____________________________________________________________________________________
 репозитории оригинальных прошивок для NanoVNA:
 
+устаревший репозиторий:
 https://github.com/ttrftech/NanoVNA/releases
 
-v1.1.00 ... v1.2.46
+папки с версиями v1.1.00 ... v1.2.46 в этом сборнике взяты из репозитория:
 https://github.com/DiSlord/NanoVNA-D/releases
 
-v1.2.50
+папка с версией v1.2.50 в этом сборнике взята из репозитория:
 https://github.com/hugen79/NanoVNA-H/releases
 _____________________________________________________________________________________
-репозиторий альтернативной прошивки DipStick для NanoVNA::
+репозитории альтернативных прошивок для NanoVNA:
 
+папка DipStick в этом сборнике взята из репозитория:
 https://github.com/HamRadioDude/NanoVNA-DipStick/releases

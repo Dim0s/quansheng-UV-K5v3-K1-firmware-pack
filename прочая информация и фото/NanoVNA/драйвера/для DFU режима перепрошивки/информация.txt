@@ -1,0 +1,4 @@
+взято из папки программы DfuSe_demo
+
+сама прога отсюда:
+https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-stm32080.html

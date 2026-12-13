@@ -1,0 +1,2 @@
+взято отсюда:
+https://www.st.com/en/development-tools/stsw-stm32102.html

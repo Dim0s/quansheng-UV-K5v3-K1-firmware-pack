@@ -1,0 +1,8 @@
+прошивки для tinySA:
+http://dfu.tinydevices.org/tinySA/DFU/
+
+прошивки для tinySA Ultra:
+http://dfu.tinydevices.org/tinySA4/DFU/
+
+альтернативная прошивка для tinySA Ultra:
+https://github.com/AlpineRadioWaves/EasySA

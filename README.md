@@ -42,11 +42,11 @@ ___
 
 ### прошивки с поддержкой модуля SI4732:
 1. [IOTCU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/IOTCU)
-2. [F4HWN](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/F4HWN) - только с установкой определённых приложений
-3. [FALCON](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/FALCON) - только с установкой определённых приложений
-4. [GOGU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/GOGU) - только с установкой определённых приложений
-5. [N7SIX](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/N7SIX) - только с установкой определённых приложений
-6. [Brass](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/Brass) - только с установкой определённых приложений
+2. [F4HWN](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/F4HWN) - только с установкой приложения [HFReceiver](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v7.0.0/apps/community/HFReceiver.zip)
+3. [FALCON](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/FALCON) - только с установкой приложения [HFReceiver](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v7.0.0/apps/community/HFReceiver.zip)
+4. [GOGU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/GOGU) - только с установкой приложения [HFReceiver](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v7.0.0/apps/community/HFReceiver.zip)
+5. [N7SIX](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/N7SIX) - только с установкой приложения [HFReceiver](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v7.0.0/apps/community/HFReceiver.zip)
+6. [Brass](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/Brass) - только с установкой приложения [HFReceiver](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v7.0.0/apps/community/HFReceiver.zip)
 7. [IJV](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/IJV) - только в платной версии
 
 ### прошивки с CW морзянкой

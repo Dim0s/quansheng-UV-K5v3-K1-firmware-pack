@@ -27,7 +27,7 @@ CECHWN - порт прошивки CEC, поддерживает SI4735
 https://github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN
 _____________________________________________________________________________________
 новая экосистема "KERN / Farad" от создателя прошивки Delta
-https://github.com/qshosfw/kern
+https://github.com/qshosfw/farad
 _____________________________________________________________________________________
 прошивка SONIC - умеет 4к каналов, вроде только 1 VFO, поддерживает мультизагрузку от Armel, универсальный мульти-приём POCSAG
 https://github.com/Robby69400/Sonic

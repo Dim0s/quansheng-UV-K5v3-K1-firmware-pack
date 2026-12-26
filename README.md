@@ -26,10 +26,10 @@ ___
 1. [Karina](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/Karina) - самый быстрый, сканирует по диапазону частот или сразу несколько бендов
 2. [KA52M](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/KA52M) - быстрый, сканирует по диапазону частот, скан-листам, сразу несколько бендов
 3. [FALCON](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/FALCON) - быстрый, сканирует по диапазону частот, скан-листам, сразу несколько бендов, есть водопад
-4. [IJV](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/IJV) - быстрый, сканирует по диапазону частот или 1 любой бенд (в бесплатной версии)
-5. [GOGU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/GOGU) - скорость средняя, сканирует по диапазону частот или по каналам, бендов нет
-6. [N7SIX](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/N7SIX) - скорость средняя, сканирует по диапазону частот, бендов нет, есть водопад
-7. [F4HWN](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/F4HWN) - скорость средняя, сканирует по диапазону частот, бендов нет
+4. [F4HWN](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/F4HWN) - в штатном спектре скорость средняя, сканирует только по диапазону частот, можно поставить приложение [SonicSpectrum](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/raw/refs/heads/main/F4HWN/v8.0.0/apps/community/SonicSpectrum.zip) который быстрый, сканирует по диапазону частот, скан-листам, сразу несколько бендов
+5. [IJV](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/IJV) - быстрый, сканирует по диапазону частот или 1 любой бенд (в бесплатной версии)
+6. [GOGU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/GOGU) - скорость средняя, сканирует по диапазону частот или по каналам, бендов нет
+7. [N7SIX](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/N7SIX) - скорость средняя, сканирует по диапазону частот, бендов нет, есть водопад
 
 ### прошивки с мессенджером:
 1. [GOGU](https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack/tree/main/GOGU) - удобный, простой, быстрый, FSK, ACK
